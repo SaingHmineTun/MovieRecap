@@ -1,0 +1,10 @@
+<resources>
+    <attr name="colorOrange" format="color" />
+    <attr name="colorOnOrange" format="color" />
+    <attr name="colorOrangeContainer" format="color" />
+    <attr name="colorOnOrangeContainer" format="color" />
+    <attr name="colorViolet" format="color" />
+    <attr name="colorOnViolet" format="color" />
+    <attr name="colorVioletContainer" format="color" />
+    <attr name="colorOnVioletContainer" format="color" />
+</resources>
